@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.meals.api.dao.FoodPlanDao">
+
+    <select id="findList" parameterType="com.meals.api.dto.FoodPlanDTO" resultType="com.meals.api.dto.FoodPlanDTO">
+        select
+        foodPlan.*,
+        userRecord.day_time,
+        teachers.tea_name,
+        student.stu_name,
+        student.stu_img
+        from food_plan foodPlan
+        left join user_record userRecord on foodPlan.record_id = userRecord.id
+		left join teachers teachers on foodPlan.teacher_id = teachers.id
+		left join student student on foodPlan.user_id = student.id
+        <where>
+            <if test="id != null and id != ''">and foodPlan.id = #{id}</if>
+            <if test="userId != null and userId != ''">and foodPlan.user_id = #{userId}</if>
+            <if test="recordId != null and recordId != ''">and foodPlan.record_id = #{recordId}</if>
+            <if test="teacherId != null and teacherId != ''">and foodPlan.teacher_id = #{teacherId}</if>
+            <if test="info != null and info != ''">and foodPlan.info = #{info}</if>
+            <if test="createTime != null and createTime != ''">and foodPlan.create_time = #{createTime}</if>
+            <if test="dayTime != null and dayTime != ''">and userRecord.day_time = #{dayTime}</if>
+            <if test="teaName != null and teaName != ''">and teachers.tea_name like concat('%',#{teaName},'%')</if>
+            <if test="stuName != null and stuName != ''">and student.stu_name like concat('%',#{stuName},'%')</if>
+            <if test="stuImg != null and stuImg != ''">and student.stu_img = #{stuImg}</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.meals.api.dto.FoodPlanDTO" resultType="java.lang.Integer">
+        select count(*) from food_plan foodPlan
+        left join user_record userRecord on foodPlan.record_id = userRecord.id
+		left join teachers teachers on foodPlan.teacher_id = teachers.id
+		left join student student on foodPlan.user_id = student.id
+        <where>
+            <if test="id != null and id != ''">and foodPlan.id = #{id}</if>
+            <if test="userId != null and userId != ''">and foodPlan.user_id = #{userId}</if>
+            <if test="recordId != null and recordId != ''">and foodPlan.record_id = #{recordId}</if>
+            <if test="teacherId != null and teacherId != ''">and foodPlan.teacher_id = #{teacherId}</if>
+            <if test="info != null and info != ''">and foodPlan.info = #{info}</if>
+            <if test="createTime != null and createTime != ''">and foodPlan.create_time = #{createTime}</if>
+            <if test="dayTime != null and dayTime != ''">and userRecord.day_time = #{dayTime}</if>
+            <if test="teaName != null and teaName != ''">and teachers.tea_name like concat('%',#{teaName},'%')</if>
+            <if test="stuName != null and stuName != ''">and student.stu_name like concat('%',#{stuName},'%')</if>
+            <if test="stuImg != null and stuImg != ''">and student.stu_img = #{stuImg}</if>
+        </where>
+    </select>
+
+</mapper>

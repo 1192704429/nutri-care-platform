@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.meals.api.dao.StudentDao">
+
+    <select id="findList" parameterType="com.meals.api.dto.StudentDTO" resultType="com.meals.api.dto.StudentDTO">
+        select
+        student.*,
+        teachers.tea_name
+        from student student
+        left join teachers teachers on student.teacher_id = teachers.id
+        <where>
+            <if test="id != null and id != ''">and student.id = #{id}</if>
+            <if test="stuName != null and stuName != ''">and student.stu_name like concat('%',#{stuName},'%')</if>
+            <if test="stuAge != null and stuAge != ''">and student.stu_age = #{stuAge}</if>
+            <if test="stuSex != null and stuSex != ''">and student.stu_sex = #{stuSex}</if>
+            <if test="stuPhone != null and stuPhone != ''">and student.stu_phone = #{stuPhone}</if>
+            <if test="stuAddress != null and stuAddress != ''">and student.stu_address = #{stuAddress}</if>
+            <if test="stuImg != null and stuImg != ''">and student.stu_img = #{stuImg}</if>
+            <if test="password != null and password != ''">and student.password = #{password}</if>
+            <if test="username != null and username != ''">and student.username = #{username}</if>
+            <if test="createTime != null and createTime != ''">and student.create_time = #{createTime}</if>
+
+            <if test="job != null and job != ''">and student.job = #{job}</if>
+            <if test="medicalHistory != null and medicalHistory != ''">and student.medical_history = #{medicalHistory}</if>
+            <if test="familyHistory != null and familyHistory != ''">and student.family_history = #{familyHistory}</if>
+            <if test="incentiveRecord != null and incentiveRecord != ''">and student.incentive_record = #{incentiveRecord}</if>
+            <if test="previousTreatment != null and previousTreatment != ''">and student.previous_treatment = #{previousTreatment}</if>
+            <if test="allergy != null and allergy != ''">and student.allergy = #{allergy}</if>
+            <if test="teacherId != null and teacherId != ''">and student.teacher_id = #{teacherId}</if>
+            <if test="teaName != null and teaName != ''">and teachers.tea_name like concat('%',#{teaName},'%')</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.meals.api.dto.StudentDTO" resultType="java.lang.Integer">
+        select count(*) from student student
+        left join teachers teachers on student.teacher_id = teachers.id
+        <where>
+            <if test="id != null and id != ''">and student.id = #{id}</if>
+            <if test="stuName != null and stuName != ''">and student.stu_name like concat('%',#{stuName},'%')</if>
+            <if test="stuAge != null and stuAge != ''">and student.stu_age = #{stuAge}</if>
+            <if test="stuSex != null and stuSex != ''">and student.stu_sex = #{stuSex}</if>
+            <if test="stuPhone != null and stuPhone != ''">and student.stu_phone = #{stuPhone}</if>
+            <if test="stuAddress != null and stuAddress != ''">and student.stu_address = #{stuAddress}</if>
+            <if test="stuImg != null and stuImg != ''">and student.stu_img = #{stuImg}</if>
+            <if test="password != null and password != ''">and student.password = #{password}</if>
+            <if test="username != null and username != ''">and student.username = #{username}</if>
+            <if test="createTime != null and createTime != ''">and student.create_time = #{createTime}</if>
+
+            <if test="job != null and job != ''">and student.job = #{job}</if>
+            <if test="medicalHistory != null and medicalHistory != ''">and student.medical_history = #{medicalHistory}</if>
+            <if test="familyHistory != null and familyHistory != ''">and student.family_history = #{familyHistory}</if>
+            <if test="incentiveRecord != null and incentiveRecord != ''">and student.incentive_record = #{incentiveRecord}</if>
+            <if test="previousTreatment != null and previousTreatment != ''">and student.previous_treatment = #{previousTreatment}</if>
+            <if test="allergy != null and allergy != ''">and student.allergy = #{allergy}</if>
+            <if test="teacherId != null and teacherId != ''">and student.teacher_id = #{teacherId}</if>
+            <if test="teaName != null and teaName != ''">and teachers.tea_name like concat('%',#{teaName},'%')</if>
+        </where>
+    </select>
+
+</mapper>
