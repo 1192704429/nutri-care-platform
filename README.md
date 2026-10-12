@@ -20,7 +20,7 @@
 | 用户 | 微信小程序端 |
 
 
-![功能模块图](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/azhou_promotion/img/module_structure/func_module_17bf569c711545d4998346241993feae.png)
+![功能模块图](docs/images/01-func-module.png)
 
 
 ## 三、技术栈说明
@@ -57,47 +57,47 @@
 
 登录页：输入账号密码，登录膳食计划后台管理
 
-![登录页：输入账号密码，登录膳食计划后台管理](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/0a7d8994-ab1b-4914-8e11-db14ec6e7930.png)
+![登录页：输入账号密码，登录膳食计划后台管理](docs/images/02-deng-lu.png)
 
 营养师管理页：管理营养师账号，可进行审核、编辑、删除操作
 
-![营养师管理页：管理营养师账号，可进行审核、编辑、删除操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/ac5c97dd-35be-4683-841a-19aea40ab26c.png)
+![营养师管理页：管理营养师账号，可进行审核、编辑、删除操作](docs/images/03-ying-yang-shi-guan-li.png)
 
 用户管理页：管理小程序用户健康档案，支持搜索增删改
 
-![用户管理页：管理小程序用户健康档案，支持搜索增删改](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/7d64dbb8-1b4e-4d5a-88d0-d9ba296b35b7.png)
+![用户管理页：管理小程序用户健康档案，支持搜索增删改](docs/images/04-yong-hu-guan-li.png)
 
 用户饮食日志管理：管理员查看并管理所有用户的饮食日志
 
-![用户饮食日志管理：管理员查看并管理所有用户的饮食日志](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/ba8e6d94-7f80-4494-86c2-2ef95df88a16.png)
+![用户饮食日志管理：管理员查看并管理所有用户的饮食日志](docs/images/05-yong-hu-yin-shi-ri-zhi-guan-li.png)
 
 食品分类管理：管理员查看并管理系统内的食品分类
 
-![食品分类管理：管理员查看并管理系统内的食品分类](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/ceced0d7-551c-42af-8659-3256e4d6c939.png)
+![食品分类管理：管理员查看并管理系统内的食品分类](docs/images/06-shi-pin-fen-lei-guan-li.png)
 
 食谱分类管理：展示并管理系统中的各类食谱分类
 
-![食谱分类管理：展示并管理系统中的各类食谱分类](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/94ce3582-b4cc-4c50-87dc-5592ab98259a.png)
+![食谱分类管理：展示并管理系统中的各类食谱分类](docs/images/07-shi-pu-fen-lei-guan-li.png)
 
 食品管理页：对系统中的食品信息进行查询和管理
 
-![食品管理页：对系统中的食品信息进行查询和管理](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/824fd9c7-0599-4878-8d64-292c309483f5.png)
+![食品管理页：对系统中的食品信息进行查询和管理](docs/images/08-shi-pin-guan-li.png)
 
 食谱管理页：管理员查看并管理系统内的全部食谱
 
-![食谱管理页：管理员查看并管理系统内的全部食谱](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f21eac11-11b2-4981-8d27-f30ff2b64e30.png)
+![食谱管理页：管理员查看并管理系统内的全部食谱](docs/images/09-shi-pu-guan-li.png)
 
 膳食计划管理页：管理员查看和管理系统内的膳食计划
 
-![膳食计划管理页：管理员查看和管理系统内的膳食计划](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/d29499fd-70a3-48c4-813a-89a2fbfa3032.png)
+![膳食计划管理页：管理员查看和管理系统内的膳食计划](docs/images/10-shan-shi-ji-hua-guan-li.png)
 
 聊天咨询管理页：管理用户与营养师的在线咨询聊天记录
 
-![聊天咨询管理页：管理用户与营养师的在线咨询聊天记录](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e43bff57-186e-4d74-8c7f-9b2a9a8b9468.png)
+![聊天咨询管理页：管理用户与营养师的在线咨询聊天记录](docs/images/11-liao-tian-zi-xun-guan-li.png)
 
 反馈意见管理页：查看并处理用户提交的意见反馈
 
-![反馈意见管理页：查看并处理用户提交的意见反馈](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/fc9e9b70-924c-463e-8c72-9bc88d86e7b3.png)
+![反馈意见管理页：查看并处理用户提交的意见反馈](docs/images/12-fan-kui-yi-jian-guan-li.png)
 
 
 ###### 营养师
@@ -118,39 +118,39 @@
 
 个人信息页：编辑个人信息，可修改账号登录密码
 
-![个人信息页：编辑个人信息，可修改账号登录密码](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/088aabe6-6bb7-4be6-87f6-3d3e2e403c3e.png)
+![个人信息页：编辑个人信息，可修改账号登录密码](docs/images/13-ge-ren-xin-xi.png)
 
 用户健康档案列表页：查看本人负责的用户健康档案，支持相关操作
 
-![用户健康档案列表页：查看本人负责的用户健康档案，支持相关操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/44a8aa42-8f3b-4765-8e9f-1f14d87149fc.png)
+![用户健康档案列表页：查看本人负责的用户健康档案，支持相关操作](docs/images/14-yong-hu-jian-kang-dang-an-lie-bi.png)
 
 用户饮食日志查看页：查看指定用户的每日饮食记录
 
-![用户饮食日志查看页：查看指定用户的每日饮食记录](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/abb6c3b2-9118-470a-8ca7-6418124d0d60.png)
+![用户饮食日志查看页：查看指定用户的每日饮食记录](docs/images/15-yong-hu-yin-shi-ri-zhi-cha-kan.png)
 
 食品管理页：管理营养师自身发布的食品信息
 
-![食品管理页：管理营养师自身发布的食品信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/adb4039b-737c-4836-82b7-0e37408aa764.png)
+![食品管理页：管理营养师自身发布的食品信息](docs/images/16-shi-pin-guan-li.png)
 
 食谱管理页：管理个人发布的食谱，支持搜索编辑删除
 
-![食谱管理页：管理个人发布的食谱，支持搜索编辑删除](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/855e5632-6f38-4955-82dc-70c80ee2978d.png)
+![食谱管理页：管理个人发布的食谱，支持搜索编辑删除](docs/images/17-shi-pu-guan-li.png)
 
 食谱管理页：编辑修改营养师自己创建的食谱信息
 
-![食谱管理页：编辑修改营养师自己创建的食谱信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/524424db-4c7b-440e-8408-6decfc46a2a6.png)
+![食谱管理页：编辑修改营养师自己创建的食谱信息](docs/images/18-shi-pu-guan-li.png)
 
 聊天咨询列表页：展示咨询用户列表，可点击进入一对一聊天
 
-![聊天咨询列表页：展示咨询用户列表，可点击进入一对一聊天](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/251d1a12-93d5-4979-8db2-34fab191d600.png)
+![聊天咨询列表页：展示咨询用户列表，可点击进入一对一聊天](docs/images/19-liao-tian-zi-xun-lie-biao.png)
 
 聊天咨询页：与咨询用户进行一对一在线聊天沟通
 
-![聊天咨询页：与咨询用户进行一对一在线聊天沟通](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/005eac21-3d9f-4165-8dd8-4c43fd1f6ebb.png)
+![聊天咨询页：与咨询用户进行一对一在线聊天沟通](docs/images/20-liao-tian-zi-xun.png)
 
 膳食计划管理页：查看并管理给用户制定的专属膳食计划
 
-![膳食计划管理页：查看并管理给用户制定的专属膳食计划](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f32da644-bfdb-44b1-8c4c-89962db833a3.png)
+![膳食计划管理页：查看并管理给用户制定的专属膳食计划](docs/images/21-shan-shi-ji-hua-guan-li.png)
 
 
 ###### 用户端
@@ -175,63 +175,63 @@
 
 注册页：用户填写信息完成膳食小程序账号注册
 
-![注册页：用户填写信息完成膳食小程序账号注册](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/5a0293b9-d22f-48e1-851d-c863c85671e3.png)
+![注册页：用户填写信息完成膳食小程序账号注册](docs/images/22-zhu-ce.png)
 
 登录页：用户输入账号密码，登录膳食小程序
 
-![登录页：用户输入账号密码，登录膳食小程序](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/c420e347-27ea-4d88-83cd-549761aa890e.png)
+![登录页：用户输入账号密码，登录膳食小程序](docs/images/23-deng-lu.png)
 
 修改密码页：修改个人账号的登录密码
 
-![修改密码页：修改个人账号的登录密码](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/8908e307-804e-444e-83f2-723cbd7b79da.png)
+![修改密码页：修改个人账号的登录密码](docs/images/24-xiu-gai-mi-ma.png)
 
 食品列表页：展示营养师发布的食品，支持搜索分类查看
 
-![食品列表页：展示营养师发布的食品，支持搜索分类查看](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/4761b3c6-caa3-48b2-86ee-6928410ea07d.png)
+![食品列表页：展示营养师发布的食品，支持搜索分类查看](docs/images/25-shi-pin-lie-biao.png)
 
 食品详情页：用户查看鹰嘴豆的食品详情信息
 
-![食品详情页：用户查看鹰嘴豆的食品详情信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/6fdf12f9-8b21-401f-8ea8-dbd5c4533573.png)
+![食品详情页：用户查看鹰嘴豆的食品详情信息](docs/images/26-shi-pin-xiang-qing.png)
 
 食谱列表页：展示按菜系筛选后的徽菜食谱供用户浏览
 
-![食谱列表页：展示按菜系筛选后的徽菜食谱供用户浏览](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/aaa8d5da-82d6-43f1-8a1f-5c747e0f46eb.png)
+![食谱列表页：展示按菜系筛选后的徽菜食谱供用户浏览](docs/images/27-shi-pu-lie-biao.png)
 
 食谱详情页：展示葱香鲫鱼的详细食谱与制作步骤
 
-![食谱详情页：展示葱香鲫鱼的详细食谱与制作步骤](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/fd074d83-45d3-4e3c-8f07-df8060018508.png)
+![食谱详情页：展示葱香鲫鱼的详细食谱与制作步骤](docs/images/28-shi-pu-xiang-qing.png)
 
 营养师列表页：展示营养师列表，供用户选择咨询
 
-![营养师列表页：展示营养师列表，供用户选择咨询](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e528918f-7964-407f-852a-61d82fde2bb6.png)
+![营养师列表页：展示营养师列表，供用户选择咨询](docs/images/29-ying-yang-shi-lie-biao.png)
 
 聊天咨询页：查看营养师详情，与营养师一对一聊天咨询
 
-![聊天咨询页：查看营养师详情，与营养师一对一聊天咨询](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/933a7814-2479-4d60-8db0-168f2e130681.png)
+![聊天咨询页：查看营养师详情，与营养师一对一聊天咨询](docs/images/30-liao-tian-zi-xun.png)
 
 饮食日志记录页：查看历史饮食日志，可新增饮食记录
 
-![饮食日志记录页：查看历史饮食日志，可新增饮食记录](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/71a88999-e1b4-4236-8bac-0c13231f3b57.png)
+![饮食日志记录页：查看历史饮食日志，可新增饮食记录](docs/images/31-yin-shi-ri-zhi-ji-lu.png)
 
 膳食计划列表页：查看营养师为你制定的专属膳食计划
 
-![膳食计划列表页：查看营养师为你制定的专属膳食计划](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/4c789f1d-6643-485f-8fa7-237f1f27129a.png)
+![膳食计划列表页：查看营养师为你制定的专属膳食计划](docs/images/32-shan-shi-ji-hua-lie-biao.png)
 
 个人中心页：展示个人中心各功能入口，供用户操作
 
-![个人中心页：展示个人中心各功能入口，供用户操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/a7b378ab-8a25-4ec9-8d67-61903a063870.png)
+![个人中心页：展示个人中心各功能入口，供用户操作](docs/images/33-ge-ren-zhong-xin.png)
 
 个人信息修改页：修改个人健康档案的基本信息
 
-![个人信息修改页：修改个人健康档案的基本信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f14de528-3de7-442a-813f-a3e4ff57f491.png)
+![个人信息修改页：修改个人健康档案的基本信息](docs/images/34-ge-ren-xin-xi-xiu-gai.png)
 
 意见反馈页：查看历史反馈记录，支持提交新的意见反馈
 
-![意见反馈页：查看历史反馈记录，支持提交新的意见反馈](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/93fc6f2b-09bc-4461-8b30-2db40372f6b9.png)
+![意见反馈页：查看历史反馈记录，支持提交新的意见反馈](docs/images/35-yi-jian-fan-kui.png)
 
 意见反馈页：提交新反馈，查看历史反馈的处理结果
 
-![意见反馈页：提交新反馈，查看历史反馈的处理结果](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/61eca230-cf32-4af3-8521-25ba29ab76e2.png)
+![意见反馈页：提交新反馈，查看历史反馈的处理结果](docs/images/36-yi-jian-fan-kui.png)
 
 
 ## 五、主要业务流程
